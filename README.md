@@ -50,7 +50,7 @@ You need [Node.js](https://nodejs.org) 22+, `ffmpeg` and `ffprobe` on your PATH,
 ```bash
 git clone https://github.com/hoodini/yuv-studio.git
 cd yuv-studio
-npm install && npm run build
+npm install
 npm start
 ```
 

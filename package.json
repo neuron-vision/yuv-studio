@@ -13,7 +13,7 @@
   "scripts": {
     "dev": "tsx watch --env-file-if-exists=.env server/index.ts --dev",
     "build": "vite build",
-    "start": "tsx --env-file-if-exists=.env server/index.ts",
+    "start": "node scripts/ensure-build.mjs && tsx --env-file-if-exists=.env server/index.ts",
     "mcp": "tsx --env-file-if-exists=.env server/mcp-stdio.ts",
     "screenshots": "node scripts/screenshots.mjs",
     "typecheck": "tsc --noEmit",
